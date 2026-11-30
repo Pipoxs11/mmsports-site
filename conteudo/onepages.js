@@ -558,6 +558,89 @@ h1 em{font-style:normal;color:${C.laranja}}
 </div>
 <div class="p">Na foto, a turma dos pequenos com o professor Matheus.</div>
 `, logoNeg),
+  // 23. Ilustração: festival esportivo de fim de ano (Instagram, 01/12/2026, divulga o artigo do blog)
+  '23-festival-de-fim-de-ano': base(C.tinta, C.creme, `
+<style>
+.top{padding:80px 80px 0}
+h1{font-size:90px;line-height:.95;font-weight:800;margin-top:22px}
+h1 em{font-style:normal;color:${C.laranja}}
+.il{display:flex;justify-content:center;margin-top:34px}
+.ages{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:32px 80px 0}
+.a{border:3px solid ${C.cobalto};border-radius:22px;padding:20px 24px}
+.a b{display:block;font-size:28px;font-weight:800;color:${C.laranja}}
+.a span{display:block;font-size:24px;line-height:1.3;margin-top:4px}
+.blog{position:absolute;left:80px;right:80px;bottom:150px;font-size:30px;font-weight:800;color:${C.nevoa}}
+</style>
+<div class="top"><div class="k" style="color:${C.laranja}">Dezembro no condomínio</div>
+<h1>Confraternização com <em>esporte</em> para todas as idades.</h1></div>
+<div class="il"><svg width="920" height="280" viewBox="0 0 920 280">
+ <rect width="920" height="280" rx="32" fill="${C.cobalto}"/>
+ ${[[90,50,C.laranja],[180,200,C.creme],[260,70,C.nevoa],[640,60,C.creme],[720,210,C.laranja],[830,90,C.nevoa],[120,150,C.nevoa],[790,170,C.creme],[330,220,C.laranja],[590,215,C.nevoa]].map(([x, y, c], i) => `<rect x="${x}" y="${y}" width="${i % 2 ? 14 : 22}" height="${i % 2 ? 22 : 12}" rx="4" fill="${c}" transform="rotate(${i * 37} ${x} ${y})"/>`).join('')}
+ <g transform="translate(460 0)">
+  <path d="M-80 46h160v44c0 52-36 86-80 86s-80-34-80-86z" fill="${C.laranja}"/>
+  <path d="M-80 62h-34c0 40 20 62 44 66M80 62h34c0 40-20 62-44 66" fill="none" stroke="${C.laranja}" stroke-width="12"/>
+  <rect x="-14" y="174" width="28" height="36" fill="${C.laranja}"/>
+  <rect x="-62" y="208" width="124" height="30" rx="8" fill="${C.creme}"/>
+  <text x="0" y="128" text-anchor="middle" font-family="Bricolage Grotesque" font-weight="800" font-size="48" fill="${C.tinta}">2026</text>
+ </g>
+ <g transform="translate(250 120)"><path d="M-18 -40l18 30 18-30" fill="none" stroke="${C.creme}" stroke-width="8"/><circle r="30" fill="${C.creme}"/><circle r="18" fill="${C.laranja}"/></g>
+ <g transform="translate(670 120)"><path d="M-18 -40l18 30 18-30" fill="none" stroke="${C.creme}" stroke-width="8"/><circle r="30" fill="${C.creme}"/><circle r="18" fill="${C.laranja}"/></g>
+</svg></div>
+<div class="ages">
+ <div class="a"><b>Pequenos</b><span>Circuito e brincadeiras sem eliminação.</span></div>
+ <div class="a"><b>Maiores</b><span>Jogos em equipe com times misturados.</span></div>
+ <div class="a"><b>Adultos</b><span>Funcional, ritmos e pais contra filhos.</span></div>
+ <div class="a"><b>60+</b><span>Alongamento, ginástica e vôlei adaptado.</span></div>
+</div>
+<div class="blog">Como organizar, passo a passo, no blog. Link na bio.</div>
+`, logoNeg),
+
+  // 24. Só texto: atividades além da bola (Instagram, 03/12/2026)
+  '24-nao-curte-bola': base(C.nevoa, C.tinta, `
+<style>
+.top{padding:96px 80px 0}
+h1{font-size:110px;line-height:.92;font-weight:800;margin-top:26px}
+h1 em{font-style:normal;color:${C.cobalto}}
+.sub{padding:30px 80px 0;font-size:36px;line-height:1.3;font-weight:700}
+.tags{display:flex;flex-wrap:wrap;gap:16px;padding:44px 80px 0}
+.tags span{background:${C.tinta};color:${C.creme};border-radius:999px;padding:16px 30px;font:800 34px 'Bricolage Grotesque'}
+.tags span:nth-child(3n+2){background:${C.cobalto}}
+.tags span:nth-child(3n){background:${C.laranja};color:${C.tinta}}
+.p{padding:44px 80px 0;font-size:30px;line-height:1.35;font-weight:600}
+</style>
+<div class="top"><div class="k" style="color:${C.cobalto}">Esporte no condomínio</div>
+<h1>Não curte bola? <em>Tem aula para você.</em></h1></div>
+<div class="sub">Esporte no condomínio vai muito além do futebol.</div>
+<div class="tags"><span>Danças</span><span>Ritmos</span><span>Pilates</span><span>Lutas</span><span>Funcional</span><span>Ginástica</span><span>Alongamento</span><span>Vôlei adaptado</span></div>
+<div class="p">Turmas separadas por idade, para crianças, adolescentes, adultos e 60+. A grade é montada conforme o espaço e a procura de cada condomínio.</div>
+`, logoCor),
+
+  // 25. Foto real: o que a aula ensina além do gol (Instagram, sábado 05/12/2026)
+  '25-alem-do-gol': base(C.creme, C.tinta, `
+<style>
+.top{padding:80px 80px 0}
+h1{font-size:80px;line-height:.98;font-weight:800;margin-top:22px}
+h1 em{font-style:normal;color:${C.cobalto}}
+.row{display:flex;gap:40px;padding:46px 80px 0}
+.row .ph{flex:none;width:400px}
+.col{flex:1;display:flex;flex-direction:column;gap:18px}
+.g{background:#fff;border-radius:22px;padding:24px 24px;border-left:10px solid ${C.cobalto}}
+.g:nth-child(2),.g:nth-child(4){border-color:${C.laranja}}
+.g b{display:block;font-size:32px;font-weight:800;line-height:1.1}
+.g span{display:block;font-size:24px;line-height:1.3;margin-top:6px;opacity:.85}
+.p{position:absolute;left:80px;right:80px;bottom:150px;font-size:28px;font-weight:700}
+</style>
+<div class="top"><div class="k" style="color:${C.laranja}">Bastidores das aulas</div>
+<h1>O que seu filho leva da aula, <em>além do gol</em>.</h1></div>
+<div class="row">${box(foto('futebol-infantil/futebol-5a9-turma-ceu-nublado-vertical.jpg'), 680)}
+<div class="col">
+ <div class="g"><b>Amizade</b><span>Os vizinhos viram time.</span></div>
+ <div class="g"><b>Respeito</b><span>Pelo colega, pelo adversário e pelas regras.</span></div>
+ <div class="g"><b>Confiança</b><span>Tentar de novo depois de errar.</span></div>
+ <div class="g"><b>Autonomia</b><span>Cuidar do material e da própria água.</span></div>
+</div></div>
+<div class="p">Na foto, uma das nossas turmas de futebol com o professor Matheus.</div>
+`, logoCor),
 };
 
 (async () => {
