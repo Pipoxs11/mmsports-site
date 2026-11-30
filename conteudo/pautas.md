@@ -16,6 +16,7 @@ Registre cada conteúdo aqui (data, canal, tema, palavra-chave) para não repeti
 - 2026-11-09: Esporte para adolescentes no condomínio (benefícios, atividades de 12 a 17 anos, motivação, como montar a turma). Palavra-chave: "esporte para adolescentes no condomínio".
 - 2026-11-16: Previsão orçamentária do condomínio para 2027 (como incluir as aulas, modelos, demanda, o que levar à assembleia). Palavra-chave: "previsão orçamentária do condomínio".
 - 2026-11-23: Férias escolares no condomínio (o que planejar em novembro, atividades de verão, cuidados com o calor e segurança). Palavra-chave: "férias escolares no condomínio".
+- 2026-11-30: Festival esportivo no condomínio (confraternização de fim de ano, passo a passo, atividades por idade, segurança). Palavra-chave: "festival esportivo no condomínio".
 
 ## Redes sociais
 - 2026-10-25 (Instagram): carrossel de apresentação refeito (fotos inteiras, sem cortar as crianças) e legenda focada em esportes coletivos, lutas, danças e ginástica.
@@ -33,3 +34,6 @@ Registre cada conteúdo aqui (data, canal, tema, palavra-chave) para não repeti
 - 2026-11-24 (Instagram): divulga o artigo de férias escolares no condomínio. Onepage com ilustração: 20-ferias-no-condominio (sol e brinquedos de verão).
 - 2026-11-26 (Instagram): Dia do Síndico (30/11), agradecimento e o que a MM Sports assume nas aulas. Onepage só texto: 21-dia-do-sindico.
 - 2026-11-28 (Instagram, sábado 9h): cuidados com o calor para as crianças brincarem ao ar livre. Onepage com foto real: 22-calor-e-criancas (futebol 4 a 7, campo aberto, panorâmica).
+- 2026-12-01 (Instagram): divulga o artigo do festival esportivo no condomínio. Onepage com ilustração: 23-festival-de-fim-de-ano (troféu e medalhas).
+- 2026-12-03 (Instagram): atividades além da bola (danças, ritmos, pilates, lutas, funcional, ginástica, alongamento, vôlei adaptado). Onepage só texto: 24-nao-curte-bola.
+- 2026-12-05 (Instagram, sábado 9h): bastidores, o que a criança leva da aula além do gol (amizade, respeito, confiança, autonomia). Onepage com foto real: 25-alem-do-gol (futebol 5 a 9, céu nublado, vertical).
