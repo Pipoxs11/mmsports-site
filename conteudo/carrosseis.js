@@ -378,6 +378,57 @@ const CARROSSEIS = {
     { tipo: 'fim', kicker: 'Resumo', titulo: 'Turma planejada em dezembro começa <em>cheia</em> em fevereiro.', sub: 'A MM Sports cuida da pesquisa, da grade e das inscrições com as famílias.', cta: 'Fale com a gente: mmsports.me' },
   ],
 
+  'quadra-pronta-2027': [
+    { tipo: 'capa', kicker: 'Gestão da área de lazer', titulo: 'Quadra pronta para <em>2027</em>', sub: 'O que revisar nas férias para as aulas voltarem em fevereiro sem imprevisto.' },
+    { tipo: 'texto', kicker: 'Por que agora', titulo: 'Férias são a <em>janela</em> da manutenção', paragrafos: [
+      'Com menos gente usando a quadra, dezembro e janeiro são o melhor momento para consertar o que ficou pendente.',
+      'Fevereiro chega com turmas cheias. <b>Quadra interditada na volta às aulas</b> é reclamação na certa.' ] },
+    { tipo: 'lista', kicker: 'Checklist', titulo: 'O que <em>revisar</em>', itens: [
+      '<b>Piso:</b> buracos, rachaduras e pintura das linhas.',
+      '<b>Tela e alambrado:</b> furos e pontos soltos.',
+      '<b>Traves, tabelas e redes:</b> fixação firme e sem ferrugem.',
+      '<b>Iluminação</b> para as turmas do fim da tarde e da noite.' ] },
+    { tipo: 'lista', kicker: 'Além da quadra', titulo: 'Não esqueça <em>disto</em>', inicio: 5, itens: [
+      '<b>Bebedouro</b> funcionando e limpo.',
+      '<b>Área de sombra</b> para pais e alunos esperando.',
+      '<b>Local para guardar o material</b> das aulas, com chave.' ] },
+    { tipo: 'fim', kicker: 'Resumo', titulo: 'Quadra revisada em janeiro é aula <em>sem pausa</em> em fevereiro.', sub: 'A MM Sports confere o espaço com o síndico antes do início de cada turma.', cta: 'Fale com a gente: mmsports.me' },
+  ],
+  'ferias-guia-dos-pais': [
+    { tipo: 'capa', kicker: 'Cada idade', titulo: 'Criança de férias no condomínio: guia para os <em>pais</em>', sub: 'Como manter o movimento sem transformar as férias em agenda lotada.' },
+    { tipo: 'texto', kicker: 'O ponto de partida', titulo: 'Férias não são <em>pausa</em> do corpo', paragrafos: [
+      'A OMS recomenda <b>60 minutos de atividade física por dia</b> para quem tem de 5 a 17 anos.',
+      'Nas férias, sem a rotina da escola, o tempo livre costuma virar tela. Um pouco de combinado muda isso.' ] },
+    { tipo: 'lista', kicker: 'No dia a dia', titulo: 'Cinco ideias <em>simples</em>', itens: [
+      '<b>Um compromisso fixo</b> por semana, com dia e hora.',
+      '<b>Manhã ao ar livre,</b> antes do sol forte.',
+      '<b>Jogo com os vizinhos</b> na quadra do condomínio.',
+      '<b>Uma atividade nova:</b> dança, luta, ginástica.',
+      '<b>Brincar junto:</b> criança imita o que vê em casa.' ] },
+    { tipo: 'lista', kicker: 'Com segurança', titulo: 'Três <em>cuidados</em>', inicio: 6, itens: [
+      '<b>Água sempre por perto</b> e pausas na sombra.',
+      '<b>Protetor solar</b> e boné nas atividades ao ar livre.',
+      '<b>Crianças pequenas</b> sempre com um adulto responsável.' ] },
+    { tipo: 'fim', kicker: 'Resumo', titulo: 'Criança que se mexe nas férias volta em fevereiro <em>pronta</em>.', sub: 'A MM Sports leva aulas esportivas para condomínios de São Paulo, para todas as idades.', cta: 'Saiba mais: mmsports.me' },
+  ],
+  'metas-2027': [
+    { tipo: 'capa', kicker: 'Planejamento', titulo: 'Cinco metas para a área de lazer em <em>2027</em>', sub: 'Para o síndico e o conselho começarem o ano com um plano simples.' },
+    { tipo: 'lista', kicker: 'As metas', titulo: 'O que buscar no <em>ano novo</em>', itens: [
+      '<b>Quadra ocupada</b> em dias comuns de semana, não só no fim de semana.',
+      '<b>Uma turma para cada idade:</b> crianças, adolescentes, adultos e 60+.',
+      '<b>Regras escritas</b> e publicadas para o uso dos espaços.',
+      '<b>Menos reclamações</b> de barulho e de disputa por horário.',
+      '<b>Moradores ouvidos:</b> uma pesquisa de interesse por semestre.' ] },
+    { tipo: 'modelo', kicker: 'Como medir', titulo: 'Sem planilha <em>complicada</em>', cards: [
+      { selo: 'Ocupação', texto: 'Quantos horários da quadra têm atividade organizada por semana.' },
+      { selo: 'Participação', texto: 'Quantos moradores frequentam alguma turma.' },
+      { selo: 'Satisfação', texto: 'O que chega pelo canal de sugestões, e o que foi resolvido.' } ] },
+    { tipo: 'texto', kicker: 'Primeiro passo', titulo: 'Comece pela <em>pesquisa</em>', paragrafos: [
+      'Antes de definir turmas, pergunte aos moradores: <b>idades, atividades e horários</b> preferidos.',
+      'Com as respostas na mão, a grade quase se monta sozinha, e a assembleia vota com mais segurança.' ] },
+    { tipo: 'fim', kicker: 'Resumo', titulo: 'Área de lazer com meta vira área de lazer com <em>gente</em>.', sub: 'A MM Sports ajuda o síndico da pesquisa com os moradores até a primeira aula.', cta: 'Fale com a gente: mmsports.me' },
+  ],
+
 };
 
 (async () => {
