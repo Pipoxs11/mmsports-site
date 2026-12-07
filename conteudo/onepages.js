@@ -641,6 +641,86 @@ h1 em{font-style:normal;color:${C.cobalto}}
 </div></div>
 <div class="p">Na foto, uma das nossas turmas de futebol com o professor Matheus.</div>
 `, logoCor),
+  // 26. Só texto: atividade física para adultos (Instagram, 08/12/2026, divulga o artigo do blog)
+  '26-adultos-2027': base(C.tinta, C.creme, `
+<style>
+.top{padding:96px 80px 0}
+h1{font-size:96px;line-height:.94;font-weight:800;margin-top:26px}
+h1 em{font-style:normal;color:${C.laranja}}
+.num{display:flex;align-items:center;gap:26px;padding:44px 80px 0}
+.num b{font:800 150px/1 'Bricolage Grotesque';color:${C.cobalto}}
+.num span{font-size:32px;line-height:1.25;font-weight:700;max-width:440px}
+.it{display:flex;gap:22px;align-items:center;padding:0 80px;margin-top:22px;font-size:32px;font-weight:700}
+.it i{flex:none;width:16px;height:46px;border-radius:8px;background:${C.laranja}}
+.lista{margin-top:30px}
+.blog{position:absolute;left:80px;right:80px;bottom:150px;font-size:30px;font-weight:800;color:${C.nevoa}}
+</style>
+<div class="top"><div class="k" style="color:${C.laranja}">Meta de 2027</div>
+<h1>"Em janeiro eu começo." <em>Comece perto de casa.</em></h1></div>
+<div class="num"><b>150</b><span>a 300 minutos de atividade moderada por semana é o que a OMS recomenda para adultos.</span></div>
+<div class="lista">
+ <div class="it"><i></i>Sem trânsito: o caminho é o elevador</div>
+ <div class="it"><i></i>Horários para quem trabalha</div>
+ <div class="it"><i></i>Funcional, pilates, danças e lutas</div>
+</div>
+<div class="blog">Guia completo no blog. Link na bio.</div>
+`, logoNeg),
+
+  // 27. Ilustração: festas de fim de ano em movimento (Instagram, 10/12/2026)
+  '27-festas-em-movimento': base(C.cobalto, C.creme, `
+<style>
+.top{padding:80px 80px 0}
+h1{font-size:88px;line-height:.95;font-weight:800;margin-top:22px}
+h1 em{font-style:normal;color:${C.laranja}}
+.il{display:flex;justify-content:center;margin-top:34px}
+.ideias{display:flex;flex-direction:column;gap:22px;padding:44px 80px 0}
+.i{display:flex;gap:22px;align-items:center;font-size:34px;font-weight:700}
+.i b{flex:none;width:50px;height:50px;border-radius:50%;background:${C.laranja};color:${C.tinta};font:800 27px 'Bricolage Grotesque';display:flex;align-items:center;justify-content:center}
+</style>
+<div class="top"><div class="k" style="color:${C.laranja}">Festas de fim de ano</div>
+<h1>Dezembro também é mês de se <em>mexer</em>.</h1></div>
+<div class="il"><svg width="920" height="250" viewBox="0 0 920 250">
+ <rect width="920" height="250" rx="32" fill="${C.tinta}"/>
+ <path d="M40 60 Q230 110 460 60 T880 60" fill="none" stroke="${C.nevoa}" stroke-width="3" stroke-opacity=".5"/>
+ ${[90,190,290,390,490,590,690,790].map((x, i) => `<line x1="${x}" y1="${70 + Math.sin(i) * 8}" x2="${x}" y2="${92 + Math.sin(i) * 8}" stroke="${C.nevoa}" stroke-width="3" stroke-opacity=".5"/><circle cx="${x}" cy="${104 + Math.sin(i) * 8}" r="13" fill="${[C.laranja, C.creme, C.cobalto][i % 3]}"/>`).join('')}
+ <g fill="${C.creme}" transform="translate(250 150)"><circle cx="0" cy="0" r="16"/><path d="M-6 18h12l10 40-8 2-9-26-9 26-8-2z"/><path d="M-4 22l-30 -20 4-6 30 16zM4 22l30-24 4 6-30 22z"/></g>
+ <g fill="${C.laranja}" transform="translate(460 150)"><circle cx="0" cy="0" r="16"/><path d="M-6 18h12l14 40-8 3-12-28-12 28-8-3z"/><path d="M-4 22l-34 8 -1-7 34-9zM4 22l30-28 5 5-30 28z"/></g>
+ <g fill="${C.creme}" transform="translate(670 150)"><circle cx="0" cy="0" r="16"/><path d="M-6 18h12l6 40-8 1-4-24-4 24-8-1z"/><path d="M-4 22l-24-30 6-4 24 28zM4 22l24-30 6 4-24 28z"/></g>
+</svg></div>
+<div class="ideias">
+ <div class="i"><b>1</b>Caminhada em família depois da ceia</div>
+ <div class="i"><b>2</b>Alongamento de manhã, antes da correria</div>
+ <div class="i"><b>3</b>Dança na confraternização</div>
+ <div class="i"><b>4</b>Brincadeira na área comum com as crianças</div>
+ <div class="i"><b>5</b>Escada no lugar do elevador</div>
+</div>
+`, logoNeg),
+
+  // 28. Foto real: presente de Natal que dura o ano (Instagram, sábado 12/12/2026)
+  '28-presente-que-dura': base(C.creme, C.tinta, `
+<style>
+.top{padding:80px 80px 0}
+h1{font-size:80px;line-height:.98;font-weight:800;margin-top:22px}
+h1 em{font-style:normal;color:${C.laranja}}
+.fw{padding:40px 80px 0}
+.lista{display:grid;grid-template-columns:1fr 1fr;gap:14px 30px;padding:32px 80px 0}
+.g{background:#fff;border-radius:20px;padding:20px 22px;border-left:10px solid ${C.cobalto}}
+.g:nth-child(2),.g:nth-child(3){border-color:${C.laranja}}
+.g b{display:block;font-size:28px;font-weight:800;line-height:1.1}
+.g span{display:block;font-size:22px;line-height:1.3;margin-top:4px;opacity:.85}
+.p{position:absolute;left:80px;right:80px;bottom:150px;font-size:26px;font-weight:700}
+</style>
+<div class="top"><div class="k" style="color:${C.laranja}">Natal em família</div>
+<h1>Presentes que tiram as crianças da <em>tela</em>.</h1></div>
+<div class="fw">${box(foto('futebol-infantil/futebol-6a10-turma-abracados-horizontal.jpg'), 440)}</div>
+<div class="lista">
+ <div class="g"><b>Bola</b><span>Clássico que nunca sai de moda.</span></div>
+ <div class="g"><b>Corda de pular</b><span>Cabe em qualquer canto.</span></div>
+ <div class="g"><b>Bambolê</b><span>Diversão para todas as idades.</span></div>
+ <div class="g"><b>Cones e bolinhas</b><span>Circuito montado em minutos.</span></div>
+</div>
+<div class="p">Na foto, uma das nossas turmas de futebol com o professor Matheus.</div>
+`, logoCor),
 };
 
 (async () => {
