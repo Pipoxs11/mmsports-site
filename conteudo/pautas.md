@@ -17,6 +17,7 @@ Registre cada conteúdo aqui (data, canal, tema, palavra-chave) para não repeti
 - 2026-11-16: Previsão orçamentária do condomínio para 2027 (como incluir as aulas, modelos, demanda, o que levar à assembleia). Palavra-chave: "previsão orçamentária do condomínio".
 - 2026-11-23: Férias escolares no condomínio (o que planejar em novembro, atividades de verão, cuidados com o calor e segurança). Palavra-chave: "férias escolares no condomínio".
 - 2026-11-30: Festival esportivo no condomínio (confraternização de fim de ano, passo a passo, atividades por idade, segurança). Palavra-chave: "festival esportivo no condomínio".
+- 2026-12-07: Atividade física para adultos no condomínio (OMS, por que o condomínio ajuda, atividades, como montar a turma, metas de 2027). Palavra-chave: "atividade física para adultos no condomínio".
 
 ## Redes sociais
 - 2026-10-25 (Instagram): carrossel de apresentação refeito (fotos inteiras, sem cortar as crianças) e legenda focada em esportes coletivos, lutas, danças e ginástica.
@@ -37,3 +38,6 @@ Registre cada conteúdo aqui (data, canal, tema, palavra-chave) para não repeti
 - 2026-12-01 (Instagram): divulga o artigo do festival esportivo no condomínio. Onepage com ilustração: 23-festival-de-fim-de-ano (troféu e medalhas).
 - 2026-12-03 (Instagram): atividades além da bola (danças, ritmos, pilates, lutas, funcional, ginástica, alongamento, vôlei adaptado). Onepage só texto: 24-nao-curte-bola.
 - 2026-12-05 (Instagram, sábado 9h): bastidores, o que a criança leva da aula além do gol (amizade, respeito, confiança, autonomia). Onepage com foto real: 25-alem-do-gol (futebol 5 a 9, céu nublado, vertical).
+- 2026-12-08 (Instagram): divulga o artigo de atividade física para adultos (meta de 2027, OMS 150 a 300 minutos). Onepage só texto: 26-adultos-2027.
+- 2026-12-10 (Instagram): festas de fim de ano em movimento, 5 ideias para se mexer em dezembro. Onepage com ilustração: 27-festas-em-movimento (varal de luzes e figuras dançando).
+- 2026-12-12 (Instagram, sábado 9h): Natal em família, presentes que tiram as crianças da tela (bola, corda, bambolê, cones). Onepage com foto real: 28-presente-que-dura (futebol 6 a 10, turma abraçada, horizontal).
