@@ -429,6 +429,55 @@ const CARROSSEIS = {
     { tipo: 'fim', kicker: 'Resumo', titulo: 'Área de lazer com meta vira área de lazer com <em>gente</em>.', sub: 'A MM Sports ajuda o síndico da pesquisa com os moradores até a primeira aula.', cta: 'Fale com a gente: mmsports.me' },
   ],
 
+  'colonia-de-ferias': [
+    { tipo: 'capa', kicker: 'Gestão da área de lazer', titulo: 'Colônia de férias no <em>condomínio</em>', sub: 'Como organizar janeiro para as crianças sem sobrecarregar o síndico.' },
+    { tipo: 'texto', kicker: 'Por que funciona', titulo: 'Janeiro com a quadra <em>cheia</em>', paragrafos: [
+      'Em janeiro, muitas crianças ficam no condomínio enquanto os pais trabalham. Sem programação, a área de lazer vira disputa por espaço.',
+      'Uma colônia com <b>horário, turmas por idade e professor responsável</b> organiza o mês e dá tranquilidade às famílias.' ] },
+    { tipo: 'lista', kicker: 'Como montar', titulo: 'Passo a <em>passo</em>', itens: [
+      '<b>Pesquisa rápida</b> com as famílias: idades e semanas de interesse.',
+      '<b>Manhãs ao ar livre,</b> antes do sol forte; tarde em espaço coberto.',
+      '<b>Turmas por idade,</b> com atividades variadas: jogos, circuitos, dança, lutas.',
+      '<b>Inscrição direta</b> com quem organiza, sem passar pela administração.' ] },
+    { tipo: 'lista', kicker: 'Não pode faltar', titulo: 'Segurança <em>primeiro</em>', inicio: 5, itens: [
+      '<b>Água e pausas na sombra</b> a cada atividade.',
+      '<b>Autorização dos pais</b> e contato de emergência de cada criança.',
+      '<b>Professor responsável</b> do começo ao fim, sem criança sozinha.' ] },
+    { tipo: 'fim', kicker: 'Resumo', titulo: 'Férias organizadas viram <em>lembrança boa</em>, não reclamação.', sub: 'A MM Sports organiza atividades esportivas para todas as idades em condomínios de São Paulo.', cta: 'Fale com a gente: mmsports.me' },
+  ],
+  'janeiro-branco': [
+    { tipo: 'capa', kicker: 'Cada idade', titulo: 'Janeiro Branco: <em>mexer o corpo</em> também cuida da cabeça', sub: 'O mês da saúde mental e o papel da atividade física no dia a dia.' },
+    { tipo: 'texto', kicker: 'A campanha', titulo: 'Começar o ano <em>cuidando</em> da mente', paragrafos: [
+      'O Janeiro Branco é a campanha brasileira que convida a falar de <b>saúde mental</b> no início do ano.',
+      'A atividade física regular está entre os hábitos que ajudam a lidar melhor com o estresse e a melhorar o sono e o humor.' ] },
+    { tipo: 'modelo', kicker: 'Em cada fase', titulo: 'O que o esporte <em>traz</em>', cards: [
+      { selo: 'Crianças', texto: 'Menos tela, mais convivência e confiança para errar e tentar de novo.' },
+      { selo: 'Adultos', texto: 'Uma pausa na rotina e um horário que é só seu, perto de casa.' },
+      { selo: '60+', texto: 'Turma, conversa e vínculo com os vizinhos, além do corpo ativo.' } ] },
+    { tipo: 'lista', kicker: 'No condomínio', titulo: 'Por que perto de casa <em>ajuda</em>', itens: [
+      '<b>Sem trânsito:</b> menos desculpa para faltar.',
+      '<b>Turma de vizinhos:</b> quem falta faz falta.',
+      '<b>Horário fixo</b> que vira parte da semana.' ] },
+    { tipo: 'fim', kicker: 'Resumo', titulo: 'Cuidar da cabeça também passa pela <em>quadra</em>.', sub: 'A atividade física não substitui acompanhamento profissional, mas é uma grande aliada.', cta: 'Saiba mais: mmsports.me' },
+  ],
+  'antes-de-contratar': [
+    { tipo: 'capa', kicker: 'Guia para síndicos', titulo: 'Cinco perguntas antes de contratar <em>aulas</em> para o condomínio', sub: 'Para escolher um parceiro que resolve, e não um que traz mais trabalho.' },
+    { tipo: 'lista', kicker: 'As perguntas', titulo: 'O que <em>perguntar</em>', itens: [
+      '<b>Quem são os professores</b> e qual a experiência deles com cada idade?',
+      '<b>Quem cuida de horários, material e lista de presença?</b>',
+      '<b>Como as turmas são divididas</b> por idade e por atividade?',
+      '<b>Como é a comunicação</b> com as famílias e com o síndico?',
+      '<b>Tem aula experimental</b> antes da decisão da assembleia?' ] },
+    { tipo: 'texto', kicker: 'Sinal de alerta', titulo: 'Quando <em>desconfiar</em>', paragrafos: [
+      'Proposta sem nada por escrito, grade igual para todas as idades ou parceiro que devolve tarefas para a administração.',
+      'Aula boa começa <b>antes da primeira aula</b>: com plano, regras e responsável definidos.' ] },
+    { tipo: 'lista', kicker: 'Para a assembleia', titulo: 'O que levar <em>por escrito</em>', inicio: 6, itens: [
+      '<b>Turmas, dias e horários</b> propostos.',
+      '<b>Regras de uso</b> dos espaços durante as aulas.',
+      '<b>Data da aula experimental</b> para os moradores conhecerem.' ] },
+    { tipo: 'fim', kicker: 'Resumo', titulo: 'Parceiro certo tira trabalho do <em>síndico</em>.', sub: 'A MM Sports cuida de professores, horários, material e comunicação com as famílias.', cta: 'Fale com a gente: mmsports.me' },
+  ],
+
 };
 
 (async () => {
