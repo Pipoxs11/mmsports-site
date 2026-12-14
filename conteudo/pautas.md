@@ -18,6 +18,7 @@ Registre cada conteúdo aqui (data, canal, tema, palavra-chave) para não repeti
 - 2026-11-23: Férias escolares no condomínio (o que planejar em novembro, atividades de verão, cuidados com o calor e segurança). Palavra-chave: "férias escolares no condomínio".
 - 2026-11-30: Festival esportivo no condomínio (confraternização de fim de ano, passo a passo, atividades por idade, segurança). Palavra-chave: "festival esportivo no condomínio".
 - 2026-12-07: Atividade física para adultos no condomínio (OMS, por que o condomínio ajuda, atividades, como montar a turma, metas de 2027). Palavra-chave: "atividade física para adultos no condomínio".
+- 2026-12-14: Regras de uso da quadra do condomínio (o que colocar no regulamento, aula x jogo livre, ajustes de férias, como aprovar). Palavra-chave: "regras de uso da quadra do condomínio".
 
 ## Redes sociais
 - 2026-10-25 (Instagram): carrossel de apresentação refeito (fotos inteiras, sem cortar as crianças) e legenda focada em esportes coletivos, lutas, danças e ginástica.
@@ -41,3 +42,6 @@ Registre cada conteúdo aqui (data, canal, tema, palavra-chave) para não repeti
 - 2026-12-08 (Instagram): divulga o artigo de atividade física para adultos (meta de 2027, OMS 150 a 300 minutos). Onepage só texto: 26-adultos-2027.
 - 2026-12-10 (Instagram): festas de fim de ano em movimento, 5 ideias para se mexer em dezembro. Onepage com ilustração: 27-festas-em-movimento (varal de luzes e figuras dançando).
 - 2026-12-12 (Instagram, sábado 9h): Natal em família, presentes que tiram as crianças da tela (bola, corda, bambolê, cones). Onepage com foto real: 28-presente-que-dura (futebol 6 a 10, turma abraçada, horizontal).
+- 2026-12-15 (Instagram, 18h): divulga o artigo de regras de uso da quadra. Onepage com ilustração: 29-regras-da-quadra (quadra e prancheta com checklist).
+- 2026-12-17 (Instagram, 18h): mensagem de fim de ano, obrigado a alunos, famílias, síndicos e patrocinadores. Onepage só texto: 30-obrigado-2026.
+- 2026-12-19 (Instagram, sábado 9h): férias em família, uma semana de atividades (seg a dom). Onepage com foto real: 31-semana-de-ferias (futebol 9 a 12, prédios ao fundo, vertical).

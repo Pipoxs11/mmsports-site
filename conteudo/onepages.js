@@ -721,6 +721,96 @@ h1 em{font-style:normal;color:${C.laranja}}
 </div>
 <div class="p">Na foto, uma das nossas turmas de futebol com o professor Matheus.</div>
 `, logoCor),
+  // 29. Ilustração: regras de uso da quadra (Instagram, 15/12/2026 18h, divulga o artigo do blog)
+  '29-regras-da-quadra': base(C.nevoa, C.tinta, `
+<style>
+.top{padding:80px 80px 0}
+h1{font-size:88px;line-height:.95;font-weight:800;margin-top:22px}
+h1 em{font-style:normal;color:${C.cobalto}}
+.il{display:flex;justify-content:center;margin-top:34px}
+.regras{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:32px 80px 0}
+.r{background:${C.tinta};color:${C.creme};border-radius:20px;padding:22px 24px}
+.r b{display:block;font-size:28px;font-weight:800;color:${C.laranja}}
+.r span{display:block;font-size:23px;line-height:1.3;margin-top:4px}
+.blog{position:absolute;left:80px;right:80px;bottom:150px;font-size:30px;font-weight:800;color:${C.cobalto}}
+</style>
+<div class="top"><div class="k" style="color:${C.cobalto}">Para síndicos · Férias e 2027</div>
+<h1>Quadra sem briga começa com <em>regra escrita</em>.</h1></div>
+<div class="il"><svg width="920" height="270" viewBox="0 0 920 270">
+ <rect width="920" height="270" rx="32" fill="${C.cobalto}"/>
+ <rect x="60" y="40" width="520" height="190" rx="6" fill="none" stroke="${C.creme}" stroke-width="6"/>
+ <line x1="320" y1="40" x2="320" y2="230" stroke="${C.creme}" stroke-width="6"/>
+ <circle cx="320" cy="135" r="44" fill="none" stroke="${C.creme}" stroke-width="6"/>
+ <rect x="60" y="95" width="60" height="80" fill="none" stroke="${C.creme}" stroke-width="6"/><rect x="520" y="95" width="60" height="80" fill="none" stroke="${C.creme}" stroke-width="6"/>
+ <circle cx="230" cy="120" r="18" fill="${C.laranja}"/>
+ <g transform="translate(640 34)">
+  <rect width="230" height="200" rx="18" fill="${C.creme}"/>
+  <rect x="80" y="-14" width="70" height="30" rx="10" fill="${C.laranja}"/>
+  ${[46, 90, 134].map(y => `<rect x="24" y="${y}" width="30" height="30" rx="8" fill="${C.cobalto}"/><path d="M31 ${y + 15}l7 8 12-15" fill="none" stroke="${C.creme}" stroke-width="5"/><rect x="68" y="${y + 9}" width="${y === 90 ? 110 : 136}" height="12" rx="6" fill="${C.tinta}" opacity=".7"/>`).join('')}
+ </g>
+</svg></div>
+<div class="regras">
+ <div class="r"><b>Grade publicada</b><span>Dias e horários das aulas no mural.</span></div>
+ <div class="r"><b>Jogo livre garantido</b><span>Horários fixos para os moradores.</span></div>
+ <div class="r"><b>Pequenos acompanhados</b><span>Fora do horário de aula.</span></div>
+ <div class="r"><b>Um canal oficial</b><span>Sugestões por escrito ao síndico.</span></div>
+</div>
+<div class="blog">Guia completo no blog. Link na bio.</div>
+`, logoCor),
+
+  // 30. Só texto: mensagem de fim de ano (Instagram, 17/12/2026 18h)
+  '30-obrigado-2026': base(C.tinta, C.creme, `
+<style>
+.top{padding:96px 80px 0}
+.ano{font:800 190px/1 'Bricolage Grotesque';color:${C.cobalto};margin-top:20px}
+h1{font-size:88px;line-height:.96;font-weight:800;margin-top:14px}
+h1 em{font-style:normal;color:${C.laranja}}
+.lista{display:flex;flex-direction:column;gap:18px;padding:46px 80px 0}
+.it{display:flex;gap:22px;align-items:center;font-size:33px;font-weight:700}
+.it i{flex:none;width:16px;height:46px;border-radius:8px;background:${C.laranja}}
+.p{padding:40px 80px 0;font-size:30px;line-height:1.35;font-weight:600;color:${C.nevoa}}
+</style>
+<div class="top"><div class="k" style="color:${C.laranja}">Fim de ano</div>
+<div class="ano">2026</div>
+<h1>Obrigado por <em>jogar junto</em>.</h1></div>
+<div class="lista">
+ <div class="it"><i></i>Aos alunos, de todas as idades</div>
+ <div class="it"><i></i>Às famílias que confiam no nosso trabalho</div>
+ <div class="it"><i></i>Aos síndicos que abriram a quadra</div>
+ <div class="it"><i></i>Aos parceiros que vestem a camisa com a gente</div>
+</div>
+<div class="p">Boas festas! Em 2027 tem mais esporte no condomínio.</div>
+`, logoNeg),
+
+  // 31. Foto real: semana de férias em movimento (Instagram, sábado 19/12/2026 9h)
+  '31-semana-de-ferias': base(C.creme, C.tinta, `
+<style>
+.top{padding:80px 80px 0}
+h1{font-size:80px;line-height:.98;font-weight:800;margin-top:22px}
+h1 em{font-style:normal;color:${C.laranja}}
+.row{display:flex;gap:40px;padding:44px 80px 0}
+.row .ph{flex:none;width:380px}
+.col{flex:1;display:flex;flex-direction:column;gap:12px}
+.d{display:flex;gap:16px;align-items:center;background:#fff;border-radius:18px;padding:14px 18px}
+.d b{flex:none;width:72px;font:800 26px 'Bricolage Grotesque';color:${C.cobalto}}
+.d:nth-child(even) b{color:${C.laranja}}
+.d span{font-size:23px;line-height:1.25;font-weight:700}
+.p{position:absolute;left:80px;right:80px;bottom:150px;font-size:26px;font-weight:700}
+</style>
+<div class="top"><div class="k" style="color:${C.laranja}">Férias em família</div>
+<h1>Uma semana de férias em <em>movimento</em>.</h1></div>
+<div class="row">${box(foto('futebol-infantil/futebol-9a12-turma-predios-vertical.jpg'), 680)}
+<div class="col">
+ <div class="d"><b>SEG</b><span>Circuito com cones na área comum</span></div>
+ <div class="d"><b>TER</b><span>Pular corda e amarelinha</span></div>
+ <div class="d"><b>QUA</b><span>Dança com a playlist da família</span></div>
+ <div class="d"><b>QUI</b><span>Bola: chute ao gol e passes</span></div>
+ <div class="d"><b>SEX</b><span>Caminhada no fim da tarde</span></div>
+ <div class="d"><b>SÁB</b><span>Jogo de pais contra filhos</span></div>
+ <div class="d"><b>DOM</b><span>Alongamento e descanso</span></div>
+</div></div>
+<div class="p">Na foto, uma das nossas turmas de futebol com o professor Matheus.</div>
+`, logoCor),
 };
 
 (async () => {
