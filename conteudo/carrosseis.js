@@ -478,6 +478,51 @@ const CARROSSEIS = {
     { tipo: 'fim', kicker: 'Resumo', titulo: 'Parceiro certo tira trabalho do <em>síndico</em>.', sub: 'A MM Sports cuida de professores, horários, material e comunicação com as famílias.', cta: 'Fale com a gente: mmsports.me' },
   ],
 
+  'calor-na-quadra': [
+    { tipo: 'capa', kicker: 'Gestão da área de lazer', titulo: 'Verão em São Paulo: aula na quadra <em>sem risco</em> no calor', sub: 'Cuidados simples para manter as atividades em janeiro e fevereiro.' },
+    { tipo: 'texto', kicker: 'Por que importa', titulo: 'O calor muda a <em>aula</em>', paragrafos: [
+      'Nos dias mais quentes, crianças e pessoas com 60 anos ou mais sentem o calor antes e com mais força.',
+      'Isso não significa parar. Significa <b>ajustar horário, ritmo e pausas</b> para a aula continuar segura.' ] },
+    { tipo: 'lista', kicker: 'Na prática', titulo: 'Cinco <em>cuidados</em>', itens: [
+      '<b>Horário certo:</b> aulas ao ar livre cedo ou no fim da tarde, longe do sol do meio-dia.',
+      '<b>Água sempre por perto</b> e pausa para beber a cada atividade.',
+      '<b>Sombra ou espaço coberto</b> como plano B nos dias mais quentes.',
+      '<b>Ritmo adaptado:</b> menos intensidade, mais pausas, mesma diversão.',
+      '<b>Roupa leve, boné e protetor solar</b> combinados com as famílias.' ] },
+    { tipo: 'lista', kicker: 'Atenção', titulo: 'Sinais para <em>parar</em>', inicio: 6, itens: [
+      '<b>Tontura, dor de cabeça ou enjoo</b> durante a atividade.',
+      '<b>Pele muito vermelha</b> e cansaço fora do normal.',
+      '<b>Na dúvida, sombra, água e descanso,</b> e aviso à família.' ] },
+    { tipo: 'fim', kicker: 'Resumo', titulo: 'No verão, a aula continua. O que muda é o <em>cuidado</em>.', sub: 'A MM Sports adapta as atividades ao clima em condomínios de São Paulo.', cta: 'Saiba mais: mmsports.me' },
+  ],
+  'aprovar-na-assembleia': [
+    { tipo: 'capa', kicker: 'Guia para síndicos', titulo: 'Como levar aulas esportivas para a <em>assembleia</em>', sub: 'Um roteiro para apresentar a ideia com clareza e sem desgaste.' },
+    { tipo: 'texto', kicker: 'O ponto de partida', titulo: 'Assembleia vota em <em>plano</em>', paragrafos: [
+      'Proposta vaga gera debate longo e decisão adiada. Proposta com dados e regras claras costuma andar.',
+      'O segredo é chegar com <b>a voz dos moradores</b> e com as respostas para as dúvidas mais comuns.' ] },
+    { tipo: 'lista', kicker: 'Antes da assembleia', titulo: 'Roteiro em <em>quatro passos</em>', itens: [
+      '<b>Pesquisa de interesse:</b> idades, atividades e horários preferidos.',
+      '<b>Grade proposta:</b> turmas por idade, dias, horários e espaços.',
+      '<b>Regras de uso:</b> barulho, reserva dos espaços e segurança.',
+      '<b>Aula experimental</b> marcada para quem quiser conhecer.' ] },
+    { tipo: 'modelo', kicker: 'Dúvidas comuns', titulo: 'O que vão <em>perguntar</em>', cards: [
+      { selo: 'Barulho', texto: 'Horários e locais combinados antes, com regras escritas.' },
+      { selo: 'Responsável', texto: 'Quem cuida de professor, material e lista de presença.' },
+      { selo: 'Adesão', texto: 'Resultado da pesquisa e plano para começar com turmas cheias.' } ] },
+    { tipo: 'fim', kicker: 'Resumo', titulo: 'Proposta bem preparada é proposta <em>aprovada</em> com menos desgaste.', sub: 'A MM Sports ajuda o síndico da pesquisa com os moradores até a primeira aula.', cta: 'Fale com a gente: mmsports.me' },
+  ],
+  'atividade-por-idade': [
+    { tipo: 'capa', kicker: 'Cada idade', titulo: 'Qual atividade para <em>cada idade</em> no condomínio', sub: 'Um guia para montar a grade de 2027 pensando em todos os moradores.' },
+    { tipo: 'modelo', kicker: 'Crianças', titulo: 'Dos 4 aos 12 <em>anos</em>', cards: [
+      { selo: '4 a 6 anos', texto: 'Brincadeiras, coordenação e primeiros contatos com bola, ritmo e equilíbrio.' },
+      { selo: '7 a 12 anos', texto: 'Futsal, futebol, lutas, dança e ginástica, com regras e trabalho em equipe.' } ] },
+    { tipo: 'modelo', kicker: 'Jovens e adultos', titulo: 'Dos 12 anos em <em>diante</em>', cards: [
+      { selo: '12 a 17 anos', texto: 'Vôlei, basquete e esportes coletivos, com espaço para competir e conviver.' },
+      { selo: 'Adultos', texto: 'Funcional, pilates, lutas, dança e esportes de quadra, no horário depois do trabalho.' } ] },
+    { tipo: 'modelo', kicker: 'Melhor idade', titulo: '60 anos ou <em>mais</em>', cards: [
+      { selo: '60+', texto: 'Ginástica, alongamento, vôlei adaptado e dança: força, equilíbrio e convivência.' } ] },
+    { tipo: 'fim', kicker: 'Resumo', titulo: 'Grade boa tem lugar para <em>todo mundo</em>.', sub: 'A MM Sports monta a grade conforme a estrutura e o interesse de cada condomínio.', cta: 'Fale com a gente: mmsports.me' },
+  ],
 };
 
 (async () => {
