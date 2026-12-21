@@ -19,6 +19,7 @@ Registre cada conteúdo aqui (data, canal, tema, palavra-chave) para não repeti
 - 2026-11-30: Festival esportivo no condomínio (confraternização de fim de ano, passo a passo, atividades por idade, segurança). Palavra-chave: "festival esportivo no condomínio".
 - 2026-12-07: Atividade física para adultos no condomínio (OMS, por que o condomínio ajuda, atividades, como montar a turma, metas de 2027). Palavra-chave: "atividade física para adultos no condomínio".
 - 2026-12-14: Regras de uso da quadra do condomínio (o que colocar no regulamento, aula x jogo livre, ajustes de férias, como aprovar). Palavra-chave: "regras de uso da quadra do condomínio".
+- 2026-12-21: Colônia de férias no condomínio (como montar em janeiro, turmas por idade, rotina da manhã, segurança). Palavra-chave: "colônia de férias no condomínio".
 
 ## Redes sociais
 - 2026-10-25 (Instagram): carrossel de apresentação refeito (fotos inteiras, sem cortar as crianças) e legenda focada em esportes coletivos, lutas, danças e ginástica.
@@ -45,3 +46,6 @@ Registre cada conteúdo aqui (data, canal, tema, palavra-chave) para não repeti
 - 2026-12-15 (Instagram, 18h): divulga o artigo de regras de uso da quadra. Onepage com ilustração: 29-regras-da-quadra (quadra e prancheta com checklist).
 - 2026-12-17 (Instagram, 18h): mensagem de fim de ano, obrigado a alunos, famílias, síndicos e patrocinadores. Onepage só texto: 30-obrigado-2026.
 - 2026-12-19 (Instagram, sábado 9h): férias em família, uma semana de atividades (seg a dom). Onepage com foto real: 31-semana-de-ferias (futebol 9 a 12, prédios ao fundo, vertical).
+- 2026-12-22 (Instagram, 18h): divulga o artigo da colônia de férias no condomínio. Onepage com ilustração: 32-colonia-de-ferias (sol e semana de segunda a sexta).
+- 2026-12-24 (Instagram, 18h): Feliz Natal, agradecimento e patrocinadores. Onepage com foto real: 33-feliz-natal (turma no torneio do Paineiras, painel do clube, vertical).
+- 2026-12-26 (Instagram, sábado 9h): 5 combinados da família para 2027 (brincar ao ar livre, menos tela, passeio a pé, experimentar um esporte, pais e filhos juntos). Onepage só texto: 34-combinados-2027.
