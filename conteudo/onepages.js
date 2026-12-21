@@ -811,6 +811,76 @@ h1 em{font-style:normal;color:${C.laranja}}
 </div></div>
 <div class="p">Na foto, uma das nossas turmas de futebol com o professor Matheus.</div>
 `, logoCor),
+  // 32. Ilustração: colônia de férias no condomínio (Instagram, 22/12/2026 18h, divulga o artigo do blog)
+  '32-colonia-de-ferias': base(C.laranja, C.tinta, `
+<style>
+.top{padding:80px 80px 0}
+h1{font-size:90px;line-height:.95;font-weight:800;margin-top:22px}
+h1 em{font-style:normal;color:${C.creme}}
+.il{display:flex;justify-content:center;margin-top:34px}
+.rot{display:flex;flex-direction:column;gap:16px;padding:36px 80px 0}
+.r{display:flex;gap:20px;align-items:center;background:${C.tinta};color:${C.creme};border-radius:18px;padding:16px 22px}
+.r b{flex:none;width:130px;font:800 26px 'Bricolage Grotesque';color:${C.laranja}}
+.r span{font-size:28px;font-weight:700}
+.blog{position:absolute;left:80px;right:80px;bottom:150px;font-size:30px;font-weight:800}
+</style>
+<div class="top"><div class="k" style="color:${C.tinta}">Janeiro no condomínio</div>
+<h1>Colônia de férias <em>sem sair de casa</em>.</h1></div>
+<div class="il"><svg width="920" height="230" viewBox="0 0 920 230">
+ <rect width="920" height="230" rx="32" fill="${C.creme}"/>
+ <g transform="translate(110 70)">${Array.from({ length: 10 }, (_, i) => `<rect x="-5" y="-62" width="10" height="24" rx="5" fill="${C.laranja}" transform="rotate(${i * 36})"/>`).join('')}<circle r="34" fill="${C.laranja}"/></g>
+ ${[0, 1, 2, 3, 4].map(i => { const x = 240 + i * 132; return `<rect x="${x}" y="40" width="112" height="150" rx="16" fill="${i % 2 ? C.cobalto : C.tinta}"/><text x="${x + 56}" y="82" text-anchor="middle" font-family="Bricolage Grotesque" font-weight="800" font-size="28" fill="${C.creme}">${['SEG','TER','QUA','QUI','SEX'][i]}</text><circle cx="${x + 56}" cy="138" r="26" fill="${C.laranja}"/><path d="M${x + 42} 138l10 10 18-20" fill="none" stroke="${C.tinta}" stroke-width="6"/>`; }).join('')}
+</svg></div>
+<div class="rot">
+ <div class="r"><b>Manhã</b><span>Jogos e circuitos ao ar livre</span></div>
+ <div class="r"><b>Pausa</b><span>Água, lanche e sombra</span></div>
+ <div class="r"><b>Calor</b><span>Dança e oficinas na área coberta</span></div>
+ <div class="r"><b>Sempre</b><span>Turmas por idade e professor responsável</span></div>
+</div>
+<div class="blog">Como organizar, passo a passo, no blog. Link na bio.</div>
+`, logoUma),
+
+  // 33. Foto real: Feliz Natal com a turma do torneio (Instagram, 24/12/2026 18h)
+  '33-feliz-natal': base(C.tinta, C.creme, `
+<style>
+.top{padding:80px 80px 0}
+h1{font-size:96px;line-height:.94;font-weight:800;margin-top:22px}
+h1 em{font-style:normal;color:${C.laranja}}
+.row{display:flex;gap:40px;padding:44px 80px 0;align-items:flex-start}
+.row .ph{flex:none;width:480px}
+.msg{flex:1;font-size:34px;line-height:1.4;font-weight:600;padding-top:8px}
+.msg b{display:block;font:800 40px/1.1 'Bricolage Grotesque';color:${C.laranja};margin-top:26px}
+.p{position:absolute;left:80px;right:80px;bottom:150px;font-size:25px;font-weight:600;color:${C.nevoa}}
+</style>
+<div class="top"><div class="k" style="color:${C.laranja}">24 de dezembro</div>
+<h1>Feliz <em>Natal</em>!</h1></div>
+<div class="row">${box(foto('torneio-paineiras/paineiras-turma-painel-do-clube-vertical.jpg'), 700)}
+<div class="msg">Que o Natal tenha casa cheia, brincadeira e tempo para estar junto.<b>Obrigado por fazer parte do nosso 2026.</b></div></div>
+<div class="p">Na foto, uma das nossas turmas no torneio do Clube Paineiras, em novembro.</div>
+`, logoNeg),
+
+  // 34. Só texto: combinados da família para 2027 (Instagram, sábado 26/12/2026 9h)
+  '34-combinados-2027': base(C.creme, C.tinta, `
+<style>
+.top{padding:96px 80px 0}
+h1{font-size:92px;line-height:.95;font-weight:800;margin-top:26px}
+h1 em{font-style:normal;color:${C.cobalto}}
+.lista{display:flex;flex-direction:column;gap:34px;padding:70px 80px 0}
+.it{display:flex;gap:28px;align-items:center}
+.it b{flex:none;width:80px;height:80px;border-radius:50%;background:${C.cobalto};color:${C.creme};font:800 32px 'Bricolage Grotesque';display:flex;align-items:center;justify-content:center}
+.it:nth-child(even) b{background:${C.laranja};color:${C.tinta}}
+.it span{font-size:40px;line-height:1.2;font-weight:700}
+</style>
+<div class="top"><div class="k" style="color:${C.laranja}">Família em movimento</div>
+<h1>5 combinados da família para <em>2027</em>.</h1></div>
+<div class="lista">
+ <div class="it"><b>1</b><span>Uma brincadeira ao ar livre por dia</span></div>
+ <div class="it"><b>2</b><span>Tela desligada na hora de brincar</span></div>
+ <div class="it"><b>3</b><span>Um passeio a pé no fim de semana</span></div>
+ <div class="it"><b>4</b><span>Cada um escolhe um esporte para experimentar</span></div>
+ <div class="it"><b>5</b><span>Pais e filhos jogando juntos</span></div>
+</div>
+`, logoCor),
 };
 
 (async () => {
