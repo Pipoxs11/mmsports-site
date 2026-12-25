@@ -523,6 +523,53 @@ const CARROSSEIS = {
       { selo: '60+', texto: 'Ginástica, alongamento, vôlei adaptado e dança: força, equilíbrio e convivência.' } ] },
     { tipo: 'fim', kicker: 'Resumo', titulo: 'Grade boa tem lugar para <em>todo mundo</em>.', sub: 'A MM Sports monta a grade conforme a estrutura e o interesse de cada condomínio.', cta: 'Fale com a gente: mmsports.me' },
   ],
+  'volta-das-turmas': [
+    { tipo: 'capa', kicker: 'Gestão da área de lazer', titulo: 'Fevereiro na quadra: como preparar a <em>volta das turmas</em>', sub: 'Um checklist para o síndico e para as famílias antes da primeira aula do ano.' },
+    { tipo: 'texto', kicker: 'Por que preparar', titulo: 'A volta começa em <em>janeiro</em>', paragrafos: [
+      'Na volta às aulas, as famílias reorganizam a semana inteira. Quem recebe as informações cedo encaixa a aula do condomínio na rotina.',
+      'Com <b>horários, turmas e combinados</b> definidos antes, fevereiro começa com quadra cheia e sem confusão.' ] },
+    { tipo: 'lista', kicker: 'Para o síndico', titulo: 'Antes da <em>primeira aula</em>', itens: [
+      '<b>Confirmar a grade</b> com dias, horários e turmas por idade.',
+      '<b>Conferir o espaço:</b> quadra, salão, iluminação e local do material.',
+      '<b>Avisar os moradores</b> no grupo, no mural e no elevador.',
+      '<b>Marcar uma aula aberta</b> para quem ainda não conhece.' ] },
+    { tipo: 'lista', kicker: 'Para as famílias', titulo: 'O que <em>combinar</em> em casa', inicio: 5, itens: [
+      '<b>Roupa, tênis e garrafa de água</b> prontos no dia da aula.',
+      '<b>Horário de chegada</b> combinado, para não perder o aquecimento.',
+      '<b>Contato atualizado</b> com quem organiza as aulas.' ] },
+    { tipo: 'fim', kicker: 'Resumo', titulo: 'Volta bem planejada é turma cheia o <em>ano inteiro</em>.', sub: 'A MM Sports organiza a grade, os professores e a comunicação com as famílias.', cta: 'Fale com a gente: mmsports.me' },
+  ],
+  'alem-da-bola': [
+    { tipo: 'capa', kicker: 'Cada idade', titulo: 'Além da bola: <em>lutas, danças</em> e ritmos no condomínio', sub: 'Atividades que cabem no salão e atraem quem não curte esporte de quadra.' },
+    { tipo: 'texto', kicker: 'A ideia', titulo: 'Nem todo mundo quer <em>jogar bola</em>', paragrafos: [
+      'Muitos condomínios montam a grade só com futebol e vôlei. Assim, uma parte dos moradores fica de fora.',
+      'Lutas, danças, ritmos, pilates e alongamento <b>usam o salão de festas</b>, que costuma ficar vazio durante a semana.' ] },
+    { tipo: 'modelo', kicker: 'Opções', titulo: 'O que dá para <em>oferecer</em>', cards: [
+      { selo: 'Lutas', texto: 'Disciplina, respeito e coordenação, para crianças, jovens e adultos.' },
+      { selo: 'Danças e ritmos', texto: 'Movimento com música e muita convivência, em qualquer idade.' },
+      { selo: 'Pilates e alongamento', texto: 'Força, postura e mobilidade, com destaque para adultos e 60+.' } ] },
+    { tipo: 'lista', kicker: 'Na prática', titulo: 'Como fazer no <em>salão</em>', itens: [
+      '<b>Piso protegido</b> e tatame ou colchonete quando a atividade pedir.',
+      '<b>Volume da música</b> e horários combinados com os vizinhos.',
+      '<b>Material guardado</b> em local próprio depois de cada aula.' ] },
+    { tipo: 'fim', kicker: 'Resumo', titulo: 'Grade variada traz <em>mais moradores</em> para a área de lazer.', sub: 'A MM Sports oferece esportes, lutas, danças, pilates e mais, conforme o interesse do condomínio.', cta: 'Saiba mais: mmsports.me' },
+  ],
+  'divulgar-as-aulas': [
+    { tipo: 'capa', kicker: 'Guia para síndicos', titulo: 'Como divulgar as aulas para os <em>moradores</em>', sub: 'Turma cheia depende de informação clara, no lugar certo e na hora certa.' },
+    { tipo: 'texto', kicker: 'O problema', titulo: 'Aula boa que ninguém <em>conhece</em>', paragrafos: [
+      'Muitas turmas começam vazias não por falta de interesse, mas porque o morador não ficou sabendo.',
+      'Uma divulgação simples, em <b>mais de um canal</b>, faz a notícia chegar a todas as idades.' ] },
+    { tipo: 'lista', kicker: 'Canais', titulo: 'Onde <em>avisar</em>', itens: [
+      '<b>Grupo do condomínio</b> com uma mensagem curta e a grade em imagem.',
+      '<b>Mural e elevador</b> para quem não acompanha o grupo.',
+      '<b>Portaria</b> preparada para responder as dúvidas mais comuns.',
+      '<b>Aula aberta</b> no fim de semana, com os moradores assistindo.' ] },
+    { tipo: 'lista', kicker: 'A mensagem', titulo: 'O que não pode <em>faltar</em>', inicio: 5, itens: [
+      '<b>Atividade, idade, dia e horário</b> de cada turma.',
+      '<b>Onde acontece</b> e o que levar.',
+      '<b>Como se inscrever,</b> sem passar pela administração.' ] },
+    { tipo: 'fim', kicker: 'Resumo', titulo: 'Morador bem informado vira <em>aluno</em>.', sub: 'A MM Sports cuida da comunicação das aulas com as famílias do condomínio.', cta: 'Fale com a gente: mmsports.me' },
+  ],
 };
 
 (async () => {
