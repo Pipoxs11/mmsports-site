@@ -20,6 +20,7 @@ Registre cada conteúdo aqui (data, canal, tema, palavra-chave) para não repeti
 - 2026-12-07: Atividade física para adultos no condomínio (OMS, por que o condomínio ajuda, atividades, como montar a turma, metas de 2027). Palavra-chave: "atividade física para adultos no condomínio".
 - 2026-12-14: Regras de uso da quadra do condomínio (o que colocar no regulamento, aula x jogo livre, ajustes de férias, como aprovar). Palavra-chave: "regras de uso da quadra do condomínio".
 - 2026-12-21: Colônia de férias no condomínio (como montar em janeiro, turmas por idade, rotina da manhã, segurança). Palavra-chave: "colônia de férias no condomínio".
+- 2026-12-28: Janeiro Branco e atividade física (o que é a campanha, por que o movimento ajuda, benefícios por idade, como o condomínio pode ajudar). Palavra-chave: "Janeiro Branco e atividade física".
 
 ## Redes sociais
 - 2026-10-25 (Instagram): carrossel de apresentação refeito (fotos inteiras, sem cortar as crianças) e legenda focada em esportes coletivos, lutas, danças e ginástica.
@@ -49,3 +50,6 @@ Registre cada conteúdo aqui (data, canal, tema, palavra-chave) para não repeti
 - 2026-12-22 (Instagram, 18h): divulga o artigo da colônia de férias no condomínio. Onepage com ilustração: 32-colonia-de-ferias (sol e semana de segunda a sexta).
 - 2026-12-24 (Instagram, 18h): Feliz Natal, agradecimento e patrocinadores. Onepage com foto real: 33-feliz-natal (turma no torneio do Paineiras, painel do clube, vertical).
 - 2026-12-26 (Instagram, sábado 9h): 5 combinados da família para 2027 (brincar ao ar livre, menos tela, passeio a pé, experimentar um esporte, pais e filhos juntos). Onepage só texto: 34-combinados-2027.
+- 2026-12-29 (Instagram, 18h): divulga o artigo do Janeiro Branco. Onepage com ilustração: 35-janeiro-branco (rosto sorrindo, batimento e coração; rotina, sono, convivência, conquistas).
+- 2026-12-31 (Instagram, 18h): Feliz 2027, agradecimento e patrocinadores. Onepage com foto real: 36-feliz-2027 (turma dos maiores com o Matheus no torneio do Paineiras, vertical).
+- 2027-01-02 (Instagram, sábado 9h): uma atividade nova para cada idade em 2027 (crianças, adolescentes, adultos, 60+). Onepage só texto: 37-atividade-nova-2027.

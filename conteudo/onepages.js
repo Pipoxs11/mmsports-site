@@ -881,6 +881,84 @@ h1 em{font-style:normal;color:${C.cobalto}}
  <div class="it"><b>5</b><span>Pais e filhos jogando juntos</span></div>
 </div>
 `, logoCor),
+  // 35. Ilustração: Janeiro Branco, mexer o corpo cuida da mente (Instagram, 29/12/2026 18h, divulga o artigo do blog)
+  '35-janeiro-branco': base(C.creme, C.tinta, `
+<style>
+.top{padding:80px 80px 0}
+h1{font-size:88px;line-height:.95;font-weight:800;margin-top:22px}
+h1 em{font-style:normal;color:${C.cobalto}}
+.il{display:flex;justify-content:center;margin-top:34px}
+.lista{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:32px 80px 0}
+.c{background:#fff;border-radius:20px;padding:22px 24px;border-left:10px solid ${C.cobalto}}
+.c:nth-child(2),.c:nth-child(3){border-color:${C.laranja}}
+.c b{display:block;font-size:29px;font-weight:800}
+.c span{display:block;font-size:23px;line-height:1.3;margin-top:4px;opacity:.85}
+.blog{position:absolute;left:80px;right:80px;bottom:150px;font-size:30px;font-weight:800;color:${C.cobalto}}
+</style>
+<div class="top"><div class="k" style="color:${C.laranja}">Janeiro Branco · Saúde mental</div>
+<h1>Mexer o corpo também cuida da <em>cabeça</em>.</h1></div>
+<div class="il"><svg width="920" height="250" viewBox="0 0 920 250">
+ <rect width="920" height="250" rx="32" fill="${C.tinta}"/>
+ <g transform="translate(200 125)">
+  <circle r="80" fill="none" stroke="${C.creme}" stroke-width="6"/>
+  <path d="M-38 6c18 26 58 26 76 0" fill="none" stroke="${C.laranja}" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="-28" cy="-20" r="9" fill="${C.creme}"/><circle cx="28" cy="-20" r="9" fill="${C.creme}"/>
+ </g>
+ <path d="M320 125h60l20-44 30 88 26-62 18 18h60" fill="none" stroke="${C.cobalto}" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+ <g transform="translate(700 125)">
+  <path d="M0 52C-70 6-60-58-16-52c8 2 14 8 16 14 2-6 8-12 16-14 44-6 54 58-16 104z" fill="${C.laranja}"/>
+ </g>
+ ${[[600,50],[820,60],[790,200],[610,200]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="7" fill="${C.nevoa}" opacity=".6"/>`).join('')}
+</svg></div>
+<div class="lista">
+ <div class="c"><b>Rotina</b><span>Horário fixo organiza a semana.</span></div>
+ <div class="c"><b>Sono</b><span>Corpo ativo dorme melhor.</span></div>
+ <div class="c"><b>Convivência</b><span>Na turma, os colegas são vizinhos.</span></div>
+ <div class="c"><b>Conquistas</b><span>Cada aula é um pequeno avanço.</span></div>
+</div>
+<div class="blog">Guia completo no blog. Link na bio.</div>
+`, logoCor),
+
+  // 36. Foto real: Feliz 2027 com a turma do torneio (Instagram, 31/12/2026 18h)
+  '36-feliz-2027': base(C.cobalto, C.creme, `
+<style>
+.top{padding:80px 80px 0}
+h1{font-size:100px;line-height:.92;font-weight:800;margin-top:22px}
+h1 em{font-style:normal;color:${C.laranja}}
+.row{display:flex;gap:40px;padding:44px 80px 0;align-items:flex-start}
+.row .ph{flex:none;width:480px}
+.msg{flex:1;font-size:34px;line-height:1.4;font-weight:600;padding-top:8px}
+.msg b{display:block;font:800 40px/1.1 'Bricolage Grotesque';color:${C.laranja};margin-top:26px}
+.p{position:absolute;left:80px;right:80px;bottom:150px;font-size:25px;font-weight:600;color:${C.nevoa}}
+</style>
+<div class="top"><div class="k" style="color:${C.laranja}">31 de dezembro</div>
+<h1>Feliz <em>2027</em>!</h1></div>
+<div class="row">${box(foto('torneio-paineiras/paineiras-turma-maiores-com-matheus-vertical.jpg'), 700)}
+<div class="msg">Que o ano novo venha com quadra cheia, amizade e muita saúde.<b>Obrigado por jogar junto em 2026.</b></div></div>
+<div class="p">Na foto, a turma dos maiores com o professor Matheus no torneio do Clube Paineiras.</div>
+`, logoNeg),
+
+  // 37. Só texto: uma atividade nova para cada idade em 2027 (Instagram, sábado 02/01/2027 9h)
+  '37-atividade-nova-2027': base(C.tinta, C.creme, `
+<style>
+.top{padding:96px 80px 0}
+h1{font-size:92px;line-height:.95;font-weight:800;margin-top:26px}
+h1 em{font-style:normal;color:${C.laranja}}
+.lista{display:flex;flex-direction:column;gap:22px;padding:56px 80px 0}
+.it{border-left:12px solid ${C.cobalto};padding:6px 0 6px 28px}
+.it:nth-child(even){border-color:${C.laranja}}
+.it b{display:block;font:800 40px/1.1 'Bricolage Grotesque'}
+.it span{display:block;font-size:29px;line-height:1.3;margin-top:6px;color:${C.nevoa}}
+</style>
+<div class="top"><div class="k" style="color:${C.laranja}">Família em movimento</div>
+<h1>Uma atividade nova para cada idade em <em>2027</em>.</h1></div>
+<div class="lista">
+ <div class="it"><b>Crianças</b><span>Lutas, dança ou um esporte com bola</span></div>
+ <div class="it"><b>Adolescentes</b><span>Vôlei, basquete ou funcional</span></div>
+ <div class="it"><b>Adultos</b><span>Pilates, ritmos ou funcional</span></div>
+ <div class="it"><b>60+</b><span>Ginástica, alongamento ou vôlei adaptado</span></div>
+</div>
+`, logoNeg),
 };
 
 (async () => {
