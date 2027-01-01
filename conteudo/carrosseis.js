@@ -570,6 +570,36 @@ const CARROSSEIS = {
       '<b>Como se inscrever,</b> sem passar pela administração.' ] },
     { tipo: 'fim', kicker: 'Resumo', titulo: 'Morador bem informado vira <em>aluno</em>.', sub: 'A MM Sports cuida da comunicação das aulas com as famílias do condomínio.', cta: 'Fale com a gente: mmsports.me' },
   ],
+  'area-de-lazer-viva': [
+    { tipo: 'capa', kicker: 'Gestão da área de lazer', titulo: 'Área de lazer vazia ou <em>viva</em>: o que muda no condomínio', sub: 'Por que ocupar a quadra e o salão faz diferença para todos os moradores.' },
+    { tipo: 'texto', kicker: 'O ponto de partida', titulo: 'Espaço bonito não basta', paragrafos: [
+      'Muitos condomínios de São Paulo têm quadra, salão e área verde que passam a maior parte da semana vazios.',
+      'O condomínio paga manutenção, limpeza e iluminação desses espaços. <b>Quando ninguém usa, o valor fica só no papel.</b>' ] },
+    { tipo: 'modelo', kicker: 'O que muda', titulo: 'Quando a área de lazer <em>ganha vida</em>', cards: [
+      { selo: 'Convivência', texto: 'Vizinhos que se conhecem resolvem conflitos com mais facilidade.' },
+      { selo: 'Cuidado', texto: 'Espaço usado com regra e responsável é espaço mais bem cuidado.' },
+      { selo: 'Satisfação', texto: 'Quem usa o que o condomínio oferece enxerga melhor o valor do que paga.' } ] },
+    { tipo: 'lista', kicker: 'Como começar', titulo: 'Três passos <em>simples</em>', itens: [
+      '<b>Pesquisa de interesse</b> com idades, atividades e horários.',
+      '<b>Grade por idade</b> em horários de pouco uso.',
+      '<b>Regras de uso</b> combinadas antes da primeira aula.' ] },
+    { tipo: 'fim', kicker: 'Resumo', titulo: 'A melhor área de lazer é a que os moradores <em>usam</em>.', sub: 'A MM Sports ajuda condomínios de São Paulo a ocupar a área de lazer com aulas para todas as idades.', cta: 'Fale com a gente: mmsports.me' },
+  ],
+  'aniversario-de-sao-paulo': [
+    { tipo: 'capa', kicker: 'Cada idade', titulo: 'São Paulo, 473 anos: a cidade que se <em>mexe perto de casa</em>', sub: 'Numa cidade de trânsito e pressa, o condomínio pode ser o lugar do esporte.' },
+    { tipo: 'texto', kicker: 'A cidade', titulo: 'Tempo é o que mais <em>falta</em>', paragrafos: [
+      'Em São Paulo, muita gente deixa de fazer atividade física por causa do deslocamento e da rotina apertada.',
+      'Quando a aula acontece <b>no térreo do prédio</b>, a desculpa do trânsito desaparece.' ] },
+    { tipo: 'lista', kicker: 'No feriado', titulo: 'Ideias para <em>25 de janeiro</em>', itens: [
+      '<b>Jogo com os vizinhos</b> na quadra, de manhã, antes do calor.',
+      '<b>Caminhada em família</b> num parque perto de casa.',
+      '<b>Alongamento ou dança</b> no salão, para todas as idades.',
+      '<b>Brincadeiras de rua</b> com as crianças na área comum.' ] },
+    { tipo: 'modelo', kicker: 'No dia a dia', titulo: 'O condomínio como <em>clube</em>', cards: [
+      { selo: 'Sem trânsito', texto: 'A aula fica a poucos passos de casa.' },
+      { selo: 'Para todas as idades', texto: 'Crianças, adolescentes, adultos e 60+ no mesmo endereço.' } ] },
+    { tipo: 'fim', kicker: 'Resumo', titulo: 'Parabéns, São Paulo. Que a cidade se mexa cada vez <em>mais perto de casa</em>.', sub: 'A MM Sports leva esporte para condomínios de São Paulo.', cta: 'Saiba mais: mmsports.me' },
+  ],
 };
 
 (async () => {
